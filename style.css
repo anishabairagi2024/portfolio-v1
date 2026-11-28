@@ -595,6 +595,7 @@ textarea:focus-visible {
   opacity: 0.4;
 }
 .timeline-item { position: relative; }
+.timeline-item + .timeline-item { margin-top: 24px; }
 .timeline-dot {
   position: absolute;
   left: -34px; top: 8px;
@@ -613,7 +614,7 @@ textarea:focus-visible {
   margin-bottom: 14px;
 }
 .timeline-top h3 { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; }
-.cgpa-badge {
+.academic-badge {
   font-family: var(--font-mono);
   font-size: 0.8rem;
   padding: 6px 14px;
@@ -622,6 +623,7 @@ textarea:focus-visible {
   border: 1px solid var(--border-strong);
   color: #fff;
 }
+.timeline-card .timeline-meta { margin-bottom: 14px; }
 .timeline-card p { color: var(--text-dim); margin-bottom: 18px; }
 .timeline-tags { display: flex; gap: 10px; flex-wrap: wrap; }
 
